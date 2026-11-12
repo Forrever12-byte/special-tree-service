@@ -178,6 +178,16 @@ h3 {
   display: block;
 }
 
+.gallery-more {
+  margin: 24px 0 0;
+  text-align: center;
+}
+
+.gallery-more a {
+  color: var(--green);
+  font-weight: 600;
+}
+
 /* CALL TO ACTION */
 .cta {
   background: var(--orange);
@@ -224,14 +234,6 @@ h3 {
   font-style: italic;
 }
 
-/* FOOTER */
-.footer {
-  background: var(--green);
-  color: #cfe0d4;
-  padding: 24px 0;
-  font-size: .95rem;
-}
-
 /* CALL CARD */
 .phone-link {
   display: block;
@@ -258,6 +260,41 @@ h3 {
 .contact-note {
   margin: 16px 0 0;
   color: #58645c;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--green);
+  color: #cfe0d4;
+  padding: 24px 0;
+  font-size: .95rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 6px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .12);
+  color: var(--white);
+  transition: background .2s, color .2s;
+}
+
+.social-links a:hover {
+  background: var(--orange);
+  color: #1b0e05;
+}
+
+.social-links svg {
+  width: 22px;
+  height: 22px;
 }
 
 /* ===== PHONE LAYOUT ===== */
