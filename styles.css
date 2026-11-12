@@ -66,6 +66,9 @@ h1 {
     font-weight: 800; 
     color: var(--green); 
     text-decoration: none; 
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 /* HERO */
@@ -259,6 +262,16 @@ h3 {
 
 /* ===== PHONE LAYOUT ===== */
 @media (max-width: 600px) {
+
+    .header-inner .btn {
+        font-size: 12px;
+        font-weight: bolder;
+        padding: 8px;
+    }
+
+  .logo {
+    font-size: 12px;
+  }
 
   .hero {
     padding: 70px 0;
