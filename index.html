@@ -8,8 +8,19 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="favicon.svg">
         <link rel="stylesheet" href="styles.css">
+        <noscript><style>.page-loader { display: none; }</style></noscript>
     </head>
     <body>
+
+        <div class="page-loader" role="status" aria-label="Loading Sanford’s Tree Service">
+            <div class="loader-brand">
+                <span class="loader-mark">
+                    <img src="favicon.svg" alt="" width="64" height="64">
+                </span>
+                <span class="loader-name">Sanford’s Tree Service</span>
+                <span class="loader-caption">Growing something great...</span>
+            </div>
+        </div>
 
         <!-- HEADER -->
         <header class="header">
@@ -151,5 +162,17 @@
             </div>
         </footer>
 
+        <script>
+            const pageLoader = document.querySelector(".page-loader");
+            const dismissPageLoader = () => {
+                pageLoader.classList.add("page-loader-hidden");
+            };
+
+            if (document.readyState === "complete") {
+                dismissPageLoader();
+            } else {
+                window.addEventListener("load", dismissPageLoader, { once: true });
+            }
+        </script>
     </body>
 </html>
