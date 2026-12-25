@@ -169,7 +169,7 @@ h1 {
 
 /* HERO */
 .hero {
-  background: linear-gradient(rgba(10, 10, 10, .7), rgba(10, 10, 10, .7)), url("images/hero.jpg") center/cover, var(--black);
+  background: linear-gradient(rgba(10, 10, 10, .58), rgba(10, 10, 10, .58)), url("https://res.cloudinary.com/pnfbjbp5/image/upload/v1798181718/hero_kpcp7x.jpg") center/cover, var(--black);
   color: var(--white);
   padding: 100px 0;
 }
